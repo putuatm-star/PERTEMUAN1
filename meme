@@ -1,0 +1,12 @@
+meme_dict = {
+            "CRINGE": "Sesuatu yang sangat aneh dan memalukan",
+            "LOL": "Tanggapan umum terhadap seusatu yang lucu"
+            "ROFL": "ROFL digunakan sebagai reaksi terhadap sesuatu yang lucu, mirip dengan LOL"
+            } 
+
+word = input("ketik kata modern yang tidak kamu mengerti(gunakan huruf kapital semua!): ")
+
+if world in meme_dict.keys():
+    print(meme_dict[word])
+else:
+    print("kita belum memiliki kata ini... Tapi kita sedang mengusahakannya!")
